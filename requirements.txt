@@ -1,0 +1,6 @@
+#Install with pip install -r requirements.txt
+
+google-adk==2.14.1
+litellm==1.109.1
+pillow
+
